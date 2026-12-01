@@ -11,9 +11,9 @@
     <style>
         body {
             font-family: 'Prompt', sans-serif;
-            background: linear-gradient(135deg, #FFC8D7 0%, #FBEFD5 50%, #C6F3EA 100%);
-            min-height: 100vh;
+            background: linear-gradient(135deg, #FBEFD5 0%, #C6F3EA 50%, #FFC8D7 100%);
             color: #60504F;
+            min-height: 100vh;
         }
         
         /* อนิเมชั่นลอยๆ สำหรับ SVG พื้นหลัง */
@@ -52,8 +52,8 @@
             background: rgba(255, 255, 255, 0.88);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 200, 215, 0.55);
-            box-shadow: 0 20px 50px -10px rgba(96, 80, 79, 0.16), 
+            border: 1px solid rgba(255, 200, 215, 0.6);
+            box-shadow: 0 20px 50px -10px rgba(198, 243, 234, 0.45), 
                         inset 0 2px 10px rgba(255, 255, 255, 0.85);
         }
 
@@ -131,9 +131,8 @@
                     <path d="M11.645 20.91l-.007-.003-.022-.012a15.247 15.247 0 01-.383-.218 25.18 25.18 0 01-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0112 5.052 5.5 5.5 0 0116.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 01-4.244 3.17 15.247 15.247 0 01-.383.219l-.022.012-.007.004-.003.001a.752.752 0 01-.704 0l-.003-.001z" />
                 </svg>
             </h1>
-            <p class="text-sm font-medium text-brown-400 mt-1">ชื่อบัญชี เกทญา</p>
+            <p class="text-sm font-medium text-brown-400 mt-1">Payment & Checkout</p>
         </div>
-
         <!-- Glass Card Container -->
         <div class="glass-card rounded-[40px] p-3 relative z-10">
             
@@ -147,7 +146,7 @@
                     <rect x="2" y="2" width="calc(100% - 4px)" height="calc(100% - 4px)" rx="34" fill="none" stroke="#FFC8D7" stroke-width="2.5" stroke-dasharray="12 12" stroke-linecap="round" class="animate-dash" />
                 </svg>
                 <div class="rounded-[28px] overflow-hidden relative shadow-sm border-[4px] border-white">
-                    <img src="line_oa_chat_261201_204306.jpeg" alt="บัญชี digital camera by grace" class="w-full h-auto object-cover">
+                    <img src="IMG_4574.jpeg" alt="บัญชี digital camera by grace" class="w-full h-auto object-cover">
                 </div>
             </div>
 
@@ -157,26 +156,48 @@
                 <!-- กล่องต้อนรับ -->
                 <div class="text-center space-y-3">
                     <p class="text-[15px] font-medium leading-relaxed text-brown-600">
-                        ชื่อบัญชี <span class="text-brown-600 font-bold bg-[#FFC8D7]/60 px-2.5 py-0.5 rounded-lg border border-[#FFC8D7] relative inline-block">
+                        <span class="inline-flex items-center justify-center gap-1">
+                            เลขบัญชีตามนี้เลยค่า
+                            <svg class="w-4 h-4 text-themePink anim-pulse" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+                        </span>
+                        <br>ชื่อบัญชี <span class="text-brown-600 font-bold bg-themePink/40 px-2.5 py-0.5 rounded-lg border border-themePink/70 relative inline-block">
                             เกทญา
                             <svg class="absolute -top-2 -right-2.5 w-4 h-4 text-themePink anim-float-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-                        </span>
+                        </span> เท่านั้นน้า!!
                     </p>
+                    
+                    <!-- คำแนะนำ -->
+                    <div class="inline-flex items-center justify-center gap-1.5 text-[11px] text-brown-600 font-medium bg-themeYellow/70 px-4 py-2.5 rounded-full border border-themeYellow shadow-sm whitespace-nowrap">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-3.5 h-3.5 text-brown-500 shrink-0">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 013.75 9.375v-4.5zM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0-.621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 01-1.125-1.125v-4.5zM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0113.5 9.375v-4.5z" />
+                        </svg>
+                        เซฟรูปสแกน หรือจิ้มคัดลอกเลขบัญชีได้เลยน้า
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-3.5 h-3.5 text-brown-500 shrink-0">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Divider -->
+                <div class="flex items-center gap-3 py-2">
+                    <div class="h-px bg-themeBlue/70 flex-1"></div>
+                    <span class="text-[11px] font-semibold text-brown-500 tracking-wider uppercase">เลือกช่องทางชำระเงิน</span>
+                    <div class="h-px bg-themeBlue/70 flex-1"></div>
                 </div>
 
                 <!-- โซนบัญชีธนาคาร + กล่องเตือนต่างๆ -->
                 <div class="space-y-4">
                     
-                    <!-- 1. บัตร K plus (ใช้สี #C6F3EA) -->
-                    <div class="virtual-card relative bg-[#C6F3EA] rounded-[24px] p-5 shadow-lg shadow-[#C6F3EA]/50 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('2361260166', this, 'kbank', 'คัดลอกเลขบัญชีแล้ว')">
+                    <!-- 1. บัตร K plus (ใช้สี #C6F3EA ThemeGreen) -->
+                    <div class="virtual-card relative bg-[#C6F3EA] rounded-[24px] p-5 shadow-lg shadow-themeGreen/40 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('2361260166', this, 'kbank', 'คัดลอกเลขบัญชีแล้ว')">
                         <svg class="absolute -right-6 -bottom-6 w-32 h-32 text-white opacity-35 transform -rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
                         
                         <div class="relative z-10 flex flex-col gap-4">
                             <div class="flex justify-between items-center">
-                                <div class="bg-white/60 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/70">
+                                <div class="bg-white/50 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/60">
                                     <span class="text-brown-600 font-bold text-sm tracking-wider">K plus</span>
                                 </div>
-                                <button type="button" class="kbank-btn bg-white text-brown-600 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
+                                <button class="kbank-btn bg-white text-brown-600 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
                                     คัดลอก
                                 </button>
@@ -188,16 +209,16 @@
                         </div>
                     </div>
 
-                    <!-- 2. บัตร ออมสิน (ใช้สี #FFC8D7) -->
-                    <div class="virtual-card relative bg-[#FFC8D7] rounded-[24px] p-5 shadow-lg shadow-[#FFC8D7]/50 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('020201204953', this, 'true', 'คัดลอกเลขบัญชีแล้ว')">
+                    <!-- 2. บัตร ออมสิน (ใช้สี #FFC8D7 ThemePink) -->
+                    <div class="virtual-card relative bg-[#FFC8D7] rounded-[24px] p-5 shadow-lg shadow-themePink/40 overflow-hidden cursor-pointer border border-white/80" onclick="copyText('020201204953', this, 'true', 'คัดลอกเลขบัญชีแล้ว')">
                         <svg class="absolute -left-6 -top-6 w-32 h-32 text-white opacity-35 transform rotate-12 pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
 
                         <div class="relative z-10 flex flex-col gap-4">
                             <div class="flex justify-between items-center">
-                                <div class="bg-white/60 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/70">
+                                <div class="bg-white/50 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/60">
                                     <span class="text-brown-600 font-bold text-sm tracking-wider">ออมสิน</span>
                                 </div>
-                                <button type="button" class="true-btn bg-white text-brown-600 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
+                                <button class="true-btn bg-white text-brown-600 text-[12px] font-bold px-4 py-2 rounded-full flex items-center gap-1.5 shadow-sm pointer-events-none">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
                                     คัดลอก
                                 </button>
@@ -209,10 +230,10 @@
                         </div>
                     </div>
 
-                    <!-- 3. กล่องคัดลอกข้อความโน๊ตสลิป (ใช้สี #FBEFD5) -->
-                    <div class="relative bg-[#FBEFD5] rounded-[20px] p-3.5 border border-[#60504F]/15 shadow-sm flex items-center justify-between gap-3 cursor-pointer hover:brightness-98 transition-colors" onclick="copyText('ซื้อ/ผ่อนกล้องกับเกรซ', this, 'note', 'คัดลอกข้อความโน๊ตสลิปแล้ว')">
+                    <!-- 3. กล่องคัดลอกข้อความโน๊ตสลิป -->
+                    <div class="relative bg-[#C6F3EA]/45 rounded-[20px] p-3.5 border border-[#C6F3EA] shadow-sm flex items-center justify-between gap-3 cursor-pointer hover:bg-[#C6F3EA]/65 transition-colors" onclick="copyText('ซื้อ/ผ่อนกล้องกับเกรซ', this, 'note', 'คัดลอกข้อความโน๊ตสลิปแล้ว')">
                         <div class="flex items-center gap-2.5">
-                            <div class="bg-white p-2 rounded-xl text-brown-600 flex-shrink-0 shadow-sm border border-[#60504F]/10">
+                            <div class="bg-[#C6F3EA] p-2 rounded-xl text-brown-600 flex-shrink-0 shadow-sm">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10" />
                                 </svg>
@@ -222,21 +243,62 @@
                                 <div class="text-[12px] font-bold text-brown-600">ซื้อ/ผ่อนกล้องกับเกรซ</div>
                             </div>
                         </div>
-                        <button type="button" class="note-btn bg-white text-brown-600 hover:bg-white/80 text-[11px] font-bold px-3 py-1.5 rounded-full flex items-center gap-1 shrink-0 border border-[#60504F]/15 transition-colors pointer-events-none shadow-sm">
+                        <button class="note-btn bg-white text-brown-600 hover:bg-white/80 text-[11px] font-bold px-3 py-1.5 rounded-full flex items-center gap-1 shrink-0 border border-[#C6F3EA] transition-colors pointer-events-none shadow-sm">
                             <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
                             คัดลอก
                         </button>
                     </div>
 
-                    <!-- 4. กล่องเงื่อนไขแปะสลิป (ใช้สี #C6F3EA) -->
-                    <div class="bg-[#C6F3EA]/75 border border-[#C6F3EA] rounded-2xl p-3 flex items-start gap-3 text-left shadow-sm">
+                    <!-- 4. กล่องเตือน +5 บาท Wallet -->
+                    <div class="relative bg-[#FBEFD5]/70 rounded-[20px] p-3.5 border-2 border-dashed border-themeYellow shadow-sm z-10 overflow-hidden transform transition-transform hover:scale-[1.02] mt-1">
+                        <svg class="absolute -right-3 -bottom-3 w-14 h-14 text-themeYellow/80 transform -rotate-12 pointer-events-none" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+
+                        <div class="flex items-start gap-3 relative z-10">
+                            <div class="bg-[#60504F] p-1.5 rounded-full shadow-md text-white flex-shrink-0 mt-1 animate-bounce">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="3" stroke="currentColor" class="w-3.5 h-3.5">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                                </svg>
+                            </div>
+                            <div class="text-[11.5px] text-brown-600 leading-relaxed text-left flex-1">
+                                <span class="inline-block bg-[#60504F] text-white text-[9px] font-bold px-2 py-0.5 rounded-full mb-1.5 tracking-wider shadow-sm">
+                                    สำคัญ
+                                </span><br>
+                                <span class="font-bold text-brown-600 text-[12.5px]">เฉพาะคนโอน wallet</span> บวกเพิ่มจากยอด
+                                <span class="bg-white px-1.5 py-0.5 rounded-md text-brown-600 font-bold border border-themeYellow whitespace-nowrap shadow-sm">5 บาท</span> นะคะ<br>
+                                <span class="text-brown-500 text-[10px] mt-1 block leading-snug">(เนื่องจากค่าธรรมเนียมแอปสูง หากไม่สะดวกแนะนำโอนเข้าธนาคารได้เลยน้า)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. กล่องเตือนโอนผิด -->
+                    <div class="bg-[#C6F3EA]/40 border border-[#C6F3EA] rounded-2xl p-3 flex items-start gap-3 text-left shadow-sm">
+                        <div class="bg-white p-1.5 rounded-full shadow-sm text-brown-600 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                            </svg>
+                        </div>
+                        <div class="text-[13px] leading-relaxed text-brown-600 font-medium">
+                            โอนผิด โอนใหม่ ไม่โอนคืนนะคะ!<br>
+                            <span class="text-brown-500 text-[12px] font-normal flex items-center gap-1 flex-wrap">
+                                สามารถทบยอดเงินไว้หักในการสั่งซื้อครั้งถัดไปได้น้า
+                                <svg class="w-3.5 h-3.5 text-themePink" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- 6. กล่องเตือนแปะสลิป -->
+                    <div class="bg-[#FFC8D7]/35 border border-[#FFC8D7]/70 rounded-2xl p-3 flex items-start gap-3 text-left shadow-sm">
                         <div class="bg-white p-1.5 rounded-full shadow-sm text-brown-600 flex-shrink-0">
                             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
                             </svg>
                         </div>
                         <div class="text-[13px] leading-relaxed text-brown-600 font-medium">
-                            รบกวนแปะสลิปทุกครั้งด้วยน้า
+                            รบกวนแปะสลิปทุกครั้งด้วยน้า<br>
+                            <span class="text-brown-500 text-[12px] font-normal flex items-center gap-1 flex-wrap">
+                                ยกเลิกไม่คืนเงินทุกกรณีนะคะ
+                                <svg class="w-3.5 h-3.5 text-themePink" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                            </span>
                         </div>
                     </div>
 
@@ -244,12 +306,12 @@
             </div>
         </div>
 
-        <!-- Footer Note (ปุ่มช่องทางติดต่อร้าน แสดงเฉพาะชื่อแอพ) -->
-        <div class="text-center flex flex-wrap items-center justify-center gap-2 text-[12px] text-brown-600 pt-1 relative z-10">
-            <a href="https://line.me/ti/p/Qntg8j1oBF" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#C6F3EA] px-5 py-2 rounded-full border border-white/80 shadow-sm hover:brightness-95 transition-all">
+        <!-- Footer Note -->
+        <div class="text-center flex flex-wrap items-center justify-center gap-2 text-[11px] text-brown-400 pt-1 relative z-10">
+            <a href="https://line.me/ti/p/Qntg8j1oBF" target="_blank" class="flex items-center gap-1.5 font-medium text-brown-600 bg-white/85 px-5 py-2 rounded-full border border-themePink/80 shadow-sm hover:bg-themePink/30 transition-colors">
                 Line
             </a>
-            <a href="https://www.facebook.com/share/195TmpfuvM/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 font-semibold text-brown-600 bg-[#FFC8D7] px-5 py-2 rounded-full border border-white/80 shadow-sm hover:brightness-95 transition-all">
+            <a href="https://www.facebook.com/share/195TmpfuvM/?mibextid=wwXIfr" target="_blank" class="flex items-center gap-1.5 font-medium text-brown-600 bg-white/85 px-5 py-2 rounded-full border border-themeGreen shadow-sm hover:bg-themeGreen/40 transition-colors">
                 Facebook
             </a>
         </div>
@@ -285,7 +347,7 @@
                 `;
                 
                 if (type === 'note') {
-                    buttonElement.classList.replace('bg-white', 'bg-[#FBEFD5]');
+                    buttonElement.classList.replace('bg-white', 'bg-[#C6F3EA]');
                 } else {
                     buttonElement.classList.replace('bg-white', 'bg-white/40');
                 }
@@ -293,7 +355,7 @@
                 setTimeout(() => {
                     buttonElement.innerHTML = originalHtml;
                     if (type === 'note') {
-                        buttonElement.classList.replace('bg-[#FBEFD5]', 'bg-white');
+                        buttonElement.classList.replace('bg-[#C6F3EA]', 'bg-white');
                     } else {
                         buttonElement.classList.replace('bg-white/40', 'bg-white');
                     }
